@@ -507,4 +507,4 @@ season,round,weather_source,race_start_local,temp_c,humidity,wind_kmh,cloud_cove
 2026,20,ERA5 reanalysis (Open-Meteo archive),2026-11-08T14:00,16.4,85.0,13.8,100.0,0.7,3.7,53.0,1.0
 2026,21,ERA5 reanalysis (Open-Meteo archive),,,,,,,,,
 2026,22,ERA5 reanalysis (Open-Meteo archive),2026-11-29T19:00,24.1,71.0,7.4,100.0,0.0,0.0,3.0,0.0
-2026,23,Open-Meteo forecast,2026-12-06T17:00,25.2,72.0,9.4,0.0,0.0,0.0,0.0,0.0
+2026,23,Open-Meteo recent analysis,2026-12-06T17:00,24.9,71.0,9.7,0.0,0.0,0.0,0.0,0.0

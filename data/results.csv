@@ -10660,3 +10660,25 @@ season,round,driverId,driverName,driverCode,nationality,constructorId,constructo
 2026,22,alonso,Fernando Alonso,ALO,Spanish,aston_martin,Aston Martin,19,20,R,0.0,34,Retired,19
 2026,22,stroll,Lance Stroll,STR,Canadian,aston_martin,Aston Martin,20,21,R,0.0,25,Retired,20
 2026,22,arvid_lindblad,Arvid Lindblad,LIN,British,rb,RB F1 Team,8,22,R,0.0,12,Retired,21
+2026,23,max_verstappen,Max Verstappen,VER,Dutch,red_bull,Red Bull,4,1,1,25.0,58,Finished,1
+2026,23,piastri,Oscar Piastri,PIA,Australian,mclaren,McLaren,5,2,2,18.0,58,Finished,6
+2026,23,antonelli,Andrea Kimi Antonelli,ANT,Italian,mercedes,Mercedes,2,3,3,15.0,58,Finished,8
+2026,23,norris,Lando Norris,NOR,British,mclaren,McLaren,7,4,4,12.0,58,Finished,4
+2026,23,russell,George Russell,RUS,British,mercedes,Mercedes,3,5,5,10.0,58,Finished,3
+2026,23,hamilton,Lewis Hamilton,HAM,British,ferrari,Ferrari,6,6,6,8.0,58,Finished,2
+2026,23,leclerc,Charles Leclerc,LEC,Monegasque,ferrari,Ferrari,8,7,7,6.0,58,Finished,5
+2026,23,hadjar,Isack Hadjar,HAD,French,red_bull,Red Bull,1,8,8,4.0,58,Finished,7
+2026,23,gasly,Pierre Gasly,GAS,French,alpine,Alpine F1 Team,11,9,9,2.0,58,Finished,19
+2026,23,bearman,Oliver Bearman,BEA,British,haas,Haas F1 Team,14,10,10,1.0,58,Finished,13
+2026,23,colapinto,Franco Colapinto,COL,Argentine,alpine,Alpine F1 Team,13,11,11,0.0,58,Finished,10
+2026,23,hulkenberg,Nico Hülkenberg,HUL,German,audi,Audi,12,12,12,0.0,58,Finished,12
+2026,23,lawson,Liam Lawson,LAW,New Zealander,rb,RB F1 Team,10,13,13,0.0,58,Finished,17
+2026,23,sainz,Carlos Sainz,SAI,Spanish,williams,Williams,15,14,14,0.0,57,Lapped,15
+2026,23,rafael_camara,Rafael Camara,CAM,Brazilian,haas,Haas F1 Team,18,15,15,0.0,57,Lapped,11
+2026,23,alonso,Fernando Alonso,ALO,Spanish,aston_martin,Aston Martin,19,16,16,0.0,57,Lapped,14
+2026,23,albon,Alexander Albon,ALB,Thai,williams,Williams,17,17,17,0.0,57,Lapped,9
+2026,23,stroll,Lance Stroll,STR,Canadian,aston_martin,Aston Martin,20,18,18,0.0,57,Lapped,16
+2026,23,perez,Sergio Pérez,PER,Mexican,cadillac,Cadillac F1 Team,22,19,19,0.0,56,Lapped,20
+2026,23,bortoleto,Gabriel Bortoleto,BOR,Brazilian,audi,Audi,16,20,R,0.0,36,Retired,18
+2026,23,bottas,Valtteri Bottas,BOT,Finnish,cadillac,Cadillac F1 Team,21,21,R,0.0,23,Retired,21
+2026,23,arvid_lindblad,Arvid Lindblad,LIN,British,rb,RB F1 Team,9,22,R,0.0,0,Retired,0
