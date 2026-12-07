@@ -862,8 +862,8 @@ season,kind,position,points,wins,id,name,team
 2025,constructor,10,22.0,0,alpine,Alpine F1 Team,
 2026,driver,1,442.0,10,antonelli,Andrea Kimi Antonelli,Mercedes
 2026,driver,2,341.0,5,max_verstappen,Max Verstappen,Red Bull
-2026,driver,3,292.0,3,russell,George Russell,Mercedes
-2026,driver,4,286.0,3,norris,Lando Norris,McLaren
+2026,driver,3,294.0,3,russell,George Russell,Mercedes
+2026,driver,4,284.0,3,norris,Lando Norris,McLaren
 2026,driver,5,283.0,1,hamilton,Lewis Hamilton,Ferrari
 2026,driver,6,262.0,1,leclerc,Charles Leclerc,Ferrari
 2026,driver,7,200.0,0,piastri,Oscar Piastri,McLaren
@@ -885,10 +885,10 @@ season,kind,position,points,wins,id,name,team
 2026,driver,23,0.0,0,bottas,Valtteri Bottas,Cadillac F1 Team
 2026,driver,24,0.0,0,perez,Sergio Pérez,Cadillac F1 Team
 2026,driver,25,0.0,0,rafael_camara,Rafael Camara,Haas F1 Team
-2026,constructor,1,734.0,13,mercedes,Mercedes,
+2026,constructor,1,736.0,13,mercedes,Mercedes,
 2026,constructor,2,545.0,2,ferrari,Ferrari,
-2026,constructor,3,486.0,3,mclaren,McLaren,
-2026,constructor,4,485.0,5,red_bull,Red Bull,
+2026,constructor,3,485.0,5,red_bull,Red Bull,
+2026,constructor,4,484.0,3,mclaren,McLaren,
 2026,constructor,5,116.0,0,rb,RB F1 Team,
 2026,constructor,6,89.0,0,alpine,Alpine F1 Team,
 2026,constructor,7,32.0,0,haas,Haas F1 Team,
