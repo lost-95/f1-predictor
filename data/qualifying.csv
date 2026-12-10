@@ -9945,28 +9945,28 @@ season,round,driverId,driverName,driverCode,constructorId,constructorName,q_pos,
 2026,21,stroll,Lance Stroll,STR,aston_martin,Aston Martin,20,97.55,3.895
 2026,21,bottas,Valtteri Bottas,BOT,cadillac,Cadillac F1 Team,21,97.601,3.949
 2026,21,bearman,Oliver Bearman,BEA,haas,Haas F1 Team,22,108.005,7.0
-2026,22,russell,George Russell,RUS,mercedes,Mercedes,1,,
-2026,22,antonelli,Andrea Kimi Antonelli,ANT,mercedes,Mercedes,2,,
-2026,22,norris,Lando Norris,NOR,mclaren,McLaren,3,,
-2026,22,piastri,Oscar Piastri,PIA,mclaren,McLaren,4,,
-2026,22,hadjar,Isack Hadjar,HAD,red_bull,Red Bull,5,,
-2026,22,max_verstappen,Max Verstappen,VER,red_bull,Red Bull,6,,
-2026,22,leclerc,Charles Leclerc,LEC,ferrari,Ferrari,7,,
-2026,22,arvid_lindblad,Arvid Lindblad,LIN,rb,RB F1 Team,8,,
-2026,22,hamilton,Lewis Hamilton,HAM,ferrari,Ferrari,9,,
-2026,22,lawson,Liam Lawson,LAW,rb,RB F1 Team,10,,
-2026,22,bearman,Oliver Bearman,BEA,haas,Haas F1 Team,11,,
-2026,22,gasly,Pierre Gasly,GAS,alpine,Alpine F1 Team,12,,
-2026,22,bortoleto,Gabriel Bortoleto,BOR,audi,Audi,13,,
-2026,22,colapinto,Franco Colapinto,COL,alpine,Alpine F1 Team,14,,
-2026,22,rafael_camara,Rafael Camara,CAM,haas,Haas F1 Team,15,,
-2026,22,hulkenberg,Nico Hülkenberg,HUL,audi,Audi,16,,
-2026,22,sainz,Carlos Sainz,SAI,williams,Williams,17,,
-2026,22,albon,Alexander Albon,ALB,williams,Williams,18,,
-2026,22,alonso,Fernando Alonso,ALO,aston_martin,Aston Martin,19,,
-2026,22,stroll,Lance Stroll,STR,aston_martin,Aston Martin,20,,
-2026,22,bottas,Valtteri Bottas,BOT,cadillac,Cadillac F1 Team,21,,
-2026,22,perez,Sergio Pérez,PER,cadillac,Cadillac F1 Team,22,,
+2026,22,russell,George Russell,RUS,mercedes,Mercedes,1,81.695,0.0
+2026,22,antonelli,Andrea Kimi Antonelli,ANT,mercedes,Mercedes,2,81.82300000000001,0.157
+2026,22,norris,Lando Norris,NOR,mclaren,McLaren,3,82.175,0.588
+2026,22,piastri,Oscar Piastri,PIA,mclaren,McLaren,4,82.245,0.673
+2026,22,hadjar,Isack Hadjar,HAD,red_bull,Red Bull,5,82.291,0.73
+2026,22,max_verstappen,Max Verstappen,VER,red_bull,Red Bull,6,82.332,0.78
+2026,22,leclerc,Charles Leclerc,LEC,ferrari,Ferrari,7,82.955,1.542
+2026,22,arvid_lindblad,Arvid Lindblad,LIN,rb,RB F1 Team,8,83.032,1.637
+2026,22,hamilton,Lewis Hamilton,HAM,ferrari,Ferrari,9,83.108,1.73
+2026,22,lawson,Liam Lawson,LAW,rb,RB F1 Team,10,83.127,1.753
+2026,22,bearman,Oliver Bearman,BEA,haas,Haas F1 Team,11,83.367,2.047
+2026,22,gasly,Pierre Gasly,GAS,alpine,Alpine F1 Team,12,83.568,2.293
+2026,22,bortoleto,Gabriel Bortoleto,BOR,audi,Audi,13,83.654,2.398
+2026,22,colapinto,Franco Colapinto,COL,alpine,Alpine F1 Team,14,83.65899999999999,2.404
+2026,22,rafael_camara,Rafael Camara,CAM,haas,Haas F1 Team,15,83.863,2.654
+2026,22,hulkenberg,Nico Hülkenberg,HUL,audi,Audi,16,83.867,2.659
+2026,22,sainz,Carlos Sainz,SAI,williams,Williams,17,84.37,3.274
+2026,22,albon,Alexander Albon,ALB,williams,Williams,18,84.55199999999999,3.497
+2026,22,alonso,Fernando Alonso,ALO,aston_martin,Aston Martin,19,84.71000000000001,3.691
+2026,22,stroll,Lance Stroll,STR,aston_martin,Aston Martin,20,85.25,4.352
+2026,22,bottas,Valtteri Bottas,BOT,cadillac,Cadillac F1 Team,21,85.363,4.49
+2026,22,perez,Sergio Pérez,PER,cadillac,Cadillac F1 Team,22,85.799,5.024
 2026,23,hadjar,Isack Hadjar,HAD,red_bull,Red Bull,1,83.956,0.0
 2026,23,antonelli,Andrea Kimi Antonelli,ANT,mercedes,Mercedes,2,84.07300000000001,0.139
 2026,23,russell,George Russell,RUS,mercedes,Mercedes,3,84.16,0.243
